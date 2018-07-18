@@ -13,3 +13,27 @@ In addition to be the Eska Quest Tracker successor, EskaTracker adds new major f
 - Install [EskaTracker : Objectives] (extension of EskaTracker).
 
 **Note:** PLoop and Scorpio are still needed.
+
+<h4>
+
+```diff
+- Important: Your settings from Eska Quest Tracker won't be transfered in the new addon, so they will be lost.
+```
+</h4>
+
+***
+## Plugins
+Unlike the Eska Quest Tracker, EskaTracker has been designed differently, the addon is generic so will do nothing specific to a content.
+
+So, i'm anticipating the following question: How EskaTracker will display my quests ? The answer is the plugins.
+
+The plugins are here to say to EskaTracker how tracks and displays this content, but can also add new features. This important you known EskaTracker is extensible.
+
+The goal behind that is open new possibilities for addon. By example, a plugin can be created for adding to EskaTracker:
+- A way to track the golds of your characters.
+- A cooldown tracking system.
+- A notes system for raid.
+
+***
+
+## New Features
