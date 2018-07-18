@@ -32,3 +32,6 @@ The goal behind that is open new possibilities for addon. By example, a plugin c
 ***
 
 ## New Features
+#### Multi-tracker system
+There is now possible to create as tracker you want. For each of them, you can decide which are the elements are displayed.
+
