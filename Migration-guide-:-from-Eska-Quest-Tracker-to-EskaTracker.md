@@ -14,12 +14,8 @@ In addition to be the Eska Quest Tracker successor, EskaTracker adds new major f
 
 **Note:** PLoop and Scorpio are still needed.
 
-<h5>
+_**Important:**_ Your settings from Eska Quest Tracker won't be transfered in the new addon, so they will be lost.
 
-```diff
-- Important: Your settings from Eska Quest Tracker won't be transfered in the new addon, so they will be lost.
-```
-</h5>
 
 ***
 ## Plugins
