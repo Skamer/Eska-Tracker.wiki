@@ -35,3 +35,24 @@ The goal behind that is open new possibilities for addon. By example, a plugin c
 #### Multi-tracker system
 There is now possible to create as tracker you want. For each of them, you can decide which are the elements are displayed.
 
+###### 1. Create a tracker 
+![](https://image.ibb.co/mTzm4J/create_a_tracker.jpg)
+
+###### 2. Select the content which must be displayed
+![](https://image.ibb.co/nh3FWy/select_tracker_block.jpg)
+
+Each block (content) can be displayed only by a one tracker. If you select a block which is already associated with an another tracker, it will be removed from this last one.
+
+#### Profils system
+
+Thanks to profils, you can now switch quickly configuration.
+
+#### Displaying rules 
+
+You are now able to set the conditions for a tracker is displayed or not. 
+
+There are 3 methods you needs to select one of them:
+- Predefined
+- Condition macro
+- Status function
+
