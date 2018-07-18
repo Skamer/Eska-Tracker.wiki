@@ -51,7 +51,7 @@ Thanks to profils, you can now switch quickly configuration.
 
 You are now able to set the conditions for a tracker is displayed or not. 
 
-There are 3 methods you needs to select one of them:
+There are 3 methods you must select one of them:
 - Predefined
 - Condition macro
 - Status function
