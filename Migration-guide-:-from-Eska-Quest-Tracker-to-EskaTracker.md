@@ -10,7 +10,7 @@ In addition to be the Eska Quest Tracker successor, EskaTracker adds new major f
 ***
 ## Installation
 - Install [EskaTracker](https://wow.curseforge.com/projects/eskatracker) (addon core).
-- Install [EskaTracker : Objectives] (extension of EskaTracker).
+- Install [EskaTracker : Objectives](extension of EskaTracker).
 
 **Note:** PLoop and Scorpio are still needed.
 
