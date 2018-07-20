@@ -43,10 +43,16 @@ There is now possible to create as tracker you want. For each of them, you can d
 
 Each block (content) can be displayed only by a one tracker. If you select a block which is already associated with an another tracker, it will be removed from this last one.
 
-#### Profils system
+#### Profiles system
+Thanks to profiles, you can now switch quickly between various configurations.
+![](https://image.ibb.co/dxOMPJ/profile_option.jpg)
 
-Thanks to profils, you can now switch quickly configuration.
+The addon includes 3 special profiles:
+* **Global profile**. All characters shared this configuration.
+* **Character profile.** Every character has their own configuration.
+* **Specialization profile.** Every specialization of character has their own configuration. 
 
+In addition of these profiles, you could also create your own profile.
 #### Displaying rules 
 
 You are now able to set the conditions for a tracker is displayed or not. 
