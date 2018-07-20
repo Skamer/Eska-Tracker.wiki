@@ -94,3 +94,5 @@ function()
 end
 ```
 The behavior will be the same than in the previous example. Take note, returning nil is equivalent to false. This is why here it's important to return true to the tracker is displayed in the case where our two conditions are not verified.
+
+### Action bars
