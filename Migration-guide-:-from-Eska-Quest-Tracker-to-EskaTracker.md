@@ -32,18 +32,18 @@ The goal behind that is open new possibilities for addon. By example, a plugin c
 ***
 
 ## New Features
-#### Multi-tracker system
+### Multi-tracker system
 There is now possible to create as tracker you want. For each of them, you can decide which are the elements are displayed.
 
-###### 1. Create a tracker 
+#### 1. Create a tracker 
 ![](https://image.ibb.co/mTzm4J/create_a_tracker.jpg)
 
-###### 2. Select the content which must be displayed
+#### 2. Select the content which must be displayed
 ![](https://image.ibb.co/nh3FWy/select_tracker_block.jpg)
 
 Each block (content) can be displayed only by a one tracker. If you select a block which is already associated with an another tracker, it will be removed from this last one.
 
-#### Profiles system
+### Profiles system
 Thanks to profiles, you can now switch quickly between various configurations.
 ![](https://image.ibb.co/dxOMPJ/profile_option.jpg)
 
@@ -53,12 +53,43 @@ The addon includes 3 special profiles:
 * **Specialization profile.** Every specialization of character has their own configuration. 
 
 In addition of these profiles, you could also create your own profile.
-#### Displaying rules 
+### Displaying rules 
 
 You are now able to set the conditions for a tracker is displayed or not. 
 
 There are 3 methods you must select one of them:
 - Predefined
-- Condition macro
+- Conditional macro
 - Status function
 
+#### Predefined method
+This method targets anybody having no knowledge in the WoW Macro system and LUA or the available cases are enough. 
+
+![](https://image.ibb.co/jb2Rry/conditional_macro_predefined.jpg)
+
+#### Condtional macro
+This method convers more cases than the previous one but asking to know the WoW Macro system. [More info here](https://wow.gamepedia.com/Macro_conditionals)
+![](https://image.ibb.co/mWOMPJ/conditional_macro_conditionals.jpg)
+
+**Example:**
+
+`[petbattle][raid] hide; show`
+
+The tracker will be hidden when you're in pet battle or in raid. It's very important to keep the _'show'_ in order to the tracker is displayed in the case where the conditions of _'hide'_ are not verified.
+
+#### Status function
+This method is for the people knows LUA and WoW API. The advantage of this method is you can make the cases the more complex, you're only limited by your imagination.
+
+![](https://image.ibb.co/btmHgy/conditional_status_function.jpg)
+
+**Example:**
+```lua
+function()
+  if IsInRaid() or C_PetBattles.IsInBattle() then
+    return false
+  end
+  
+  return true
+end
+```
+The behavior will be the same than in the previous example. Take note, returning nil is equivalent to false. This is why here it's important to return true to the tracker is displayed in the case where our two conditions are not verified.
