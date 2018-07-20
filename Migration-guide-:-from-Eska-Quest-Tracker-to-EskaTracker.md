@@ -69,6 +69,7 @@ This method targets anybody having no knowledge in the WoW Macro system and LUA 
 
 #### Condtional macro
 This method convers more cases than the previous one but asking to know the WoW Macro system. [More info here](https://wow.gamepedia.com/Macro_conditionals)
+
 ![](https://image.ibb.co/mWOMPJ/conditional_macro_conditionals.jpg)
 
 **Example:**
