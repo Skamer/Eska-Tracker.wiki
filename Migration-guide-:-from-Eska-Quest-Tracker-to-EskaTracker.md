@@ -96,3 +96,22 @@ end
 The behavior will be the same than in the previous example. Take note, returning nil is equivalent to false. This is why here it's important to return true to the tracker is displayed in the case where our two conditions are not verified.
 
 ### Action bars
+
+EskaTracker provide a simple way the plugins are able to create their action buttons. By example, the plugin EskaTracker : Objective use it for quest items.
+
+#### 1. Create an action bar 
+![](https://image.ibb.co/b2XuZJ/create_an_actionbar.jpg)
+You can type you want, here i decided to name it 'Quest items'.
+
+#### 2. Edit the action bar settings
+Once created, you can customizing some settings. 
+![](https://image.ibb.co/mnWeZJ/actionbar_setting.jpg)
+
+#### 3. Link a category
+As there is no category linked with our action bar, no action buttons will be displayed. We can fix that in our action bar options in going to \'Action Buttons\' tab.
+
+![](https://image.ibb.co/gOUSMy/actionbar_link_buttons.jpg)
+
+Here, we've linked the category `Quest Items` to our action bar. When a plugin will create an action button with `Quest Items` category , this one will be displayed by our action bar. So, we have created a quest items bar.
+
+Other things, don't pay attention about Custom Mode. It's somethings which isn't implemented.
