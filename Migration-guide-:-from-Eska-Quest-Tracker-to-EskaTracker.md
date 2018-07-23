@@ -114,4 +114,4 @@ As there is no category linked with our action bar, no action buttons will be di
 
 Here, we've linked the category `Quest Items` to our action bar. When a plugin will create an action button with `Quest Items` category , this one will be displayed by our action bar. So, we have created a quest items bar.
 
-Other things, don't pay attention about Custom Mode. It's somethings which isn't implemented.
+Other things, don't pay attention about Custom Mode. It's something which isn't implemented.
