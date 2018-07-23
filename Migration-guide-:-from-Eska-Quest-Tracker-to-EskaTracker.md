@@ -115,3 +115,11 @@ As there is no category linked with our action bar, no action buttons will be di
 Here, we've linked the category `Quest Items` to our action bar. When a plugin will create an action button with `Quest Items` category , this one will be displayed by our action bar. So, we have created a quest items bar.
 
 Other things, don't pay attention about Custom Mode. It's something which isn't implemented.
+
+### Idle Mode (Experimental)
+The idle mode is a feature which controls the transparence of tracker when it has no activity since x seconds.
+![](https://image.ibb.co/nfxa8d/tracker_idle_mode.jpg)
+
+**Important:** The idle mode depends on other plugins for knowing if an activity has occurred.
+
+Currently, the idle mode is experimental, so you may expect some issues.
