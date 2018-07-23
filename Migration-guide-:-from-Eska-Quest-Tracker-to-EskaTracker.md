@@ -123,3 +123,5 @@ The idle mode is a feature which controls the transparence of tracker when it ha
 **Important:** The idle mode depends on other plugins for knowing if an activity has occurred.
 
 Currently, the idle mode is experimental, so you may expect some issues.
+
+***
