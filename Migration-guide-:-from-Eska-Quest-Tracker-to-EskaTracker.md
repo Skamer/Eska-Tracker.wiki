@@ -22,7 +22,7 @@ Unlike the Eska Quest Tracker, EskaTracker has been designed differently, the ad
 
 So, i'm anticipating the following question: How EskaTracker will display my quests ? The answer is the plugins.
 
-The plugins are here to say to EskaTracker how tracks and displays this content, but can also add new features. This important you known EskaTracker is extensible.
+The plugins are here for saying to EskaTracker how tracks and displays this content, but can also add new features. It's important to known EskaTracker is extensible.
 
 The goal behind that is open new possibilities for addon. By example, a plugin can be created for adding to EskaTracker:
 - A way to track the golds of your characters.
@@ -115,6 +115,15 @@ As there is no category linked with our action bar, no action buttons will be di
 Here, we've linked the category `Quest Items` to our action bar. When a plugin will create an action button with `Quest Items` category , this one will be displayed by our action bar. So, we have created a quest items bar.
 
 Other things, don't pay attention about Custom Mode. It's something which isn't implemented.
+
+### Notification system
+The Notification system is a tool could be used by plugins or external addons for alerting the player when he should be.
+
+You can select which tracker will be used for displaying the notifications from options.
+![](https://image.ibb.co/hsmBio/notification_option.jpg)
+
+The plugin EskaTracker : Objectives uses this system for showing the quest popup.
+![](https://image.ibb.co/f70U3o/notification_design_compare.jpg)
 
 ### Idle Mode (Experimental)
 The idle mode is a feature which controls the transparence of tracker when it has no activity since x seconds.
